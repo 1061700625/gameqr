@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="20dp"
+    android:paddingTop="20dp"
+    android:paddingEnd="20dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:letterSpacing="0.08"
+        android:text="重要提示"
+        android:textColor="@color/c_accent"
+        android:textSize="10sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="serif"
+            android:text="使用前风险提示"
+            android:textColor="@color/c_text"
+            android:textSize="19sp" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="14dp"
+        android:background="@color/c_rule_strong" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="280dp"
+        android:layout_marginTop="12dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="4dp"
+            android:text="本工具为非官方第三方扫码登录辅助工具，未经任何游戏运营商授权或认可。\n\n一、账号风险\n使用本工具登录可能违反游戏用户协议，运营商有权采取强制下线、冻结或封禁等措施，相关后果由你自行承担。\n\n二、凭证处理\n本工具仅读取扫码回调中的授权码并转发给目标游戏，不另行存储或上传；内嵌网页可能保留微信页面的会话信息，链路亦存在被截获的可能，凭证泄露可能导致账号被盗或虚拟财产损失。\n\n三、工具性质\n仅辅助登录流程，不保证兼容性或持续可用，游戏策略调整可能导致失效。\n\n四、同意边界\n点击下方同意仅表示你知悉并自愿承担上述风险，不构成游戏运营商的授权或认可；请勿在不信任的设备或网络中使用。"
+            android:textColor="@color/c_text"
+            android:textSize="13sp" />
+    </ScrollView>
+
+    <CheckBox
+        android:id="@+id/agreeCheckBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:buttonTint="@color/c_accent"
+        android:checked="false"
+        android:text="我已完整阅读并理解上述风险，自愿继续"
+        android:textColor="@color/c_text"
+        android:textSize="13sp" />
+</LinearLayout>

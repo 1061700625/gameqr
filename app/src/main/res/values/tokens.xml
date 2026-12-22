@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 纸本编辑索引 · 色彩令牌（暖纸底 / 深墨字 / 印刷朱红刊头） -->
+    <color name="c_bg">#F2EDE3</color>
+    <color name="c_surface">#FAF7F0</color>
+    <color name="c_text">#23201B</color>
+    <color name="c_muted">#6F685C</color>
+    <color name="c_faint">#968D7E</color>
+    <color name="c_accent">#B23C1E</color>
+    <color name="c_accent_deep">#8E2C14</color>
+    <color name="c_accent_wash">#F3DED4</color>
+    <color name="c_on_accent">#FFF6EF</color>
+    <color name="c_on_accent_dim">#E9BFAE</color>
+    <color name="c_on_accent_watermark">#33FFF6EF</color>
+    <color name="c_rule">#D8D1C3</color>
+    <color name="c_rule_strong">#B9B0A0</color>
+
+    <dimen name="t_masthead">26sp</dimen>
+    <dimen name="t_page_number">22sp</dimen>
+</resources>
